@@ -1,0 +1,10 @@
+Temp_C=21.8,Humidity_pct=43.2,Supply_V=3.301
+Temp_C=21.9,Humidity_pct=43.4,Supply_V=3.308
+Temp_C=22.2,Humidity_pct=43.3,Supply_V=3.295
+Temp_C=ERR,Humidity_pct=43.1,Supply_V=3.302
+Temp_C=22.6,Humidity_pct=43.0,Supply_V=3.307
+Temp_C=22.4,Humidity_pct=42.7,Supply_V=3.306
+Temp_C=22.7,Humidity_pct=42.5,Supply_V=3.301
+Temp_C=22.8,Humidity_pct=42.4,Supply_V=3.299
+Temp_C=22.6,Humidity_pct=42.3,Supply_V=3.302
+Temp_C=22.1,Humidity_pct=42.4,Supply_V=3.300
